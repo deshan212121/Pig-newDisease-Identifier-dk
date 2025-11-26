@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pig Disease Identifier - Created by Sebastian</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Pig Disease Identifier</h1>
+<p>Tick the symptoms you observe, then click <strong>Identify</strong>. All symptoms are listed together.</p>
+
+<div id="symptom-area">
+    <h3>Symptoms (One List)</h3>
+
+    <div id="symptoms">
+        <!-- ONE-LINE SYMPTOM LIST -->
+        <label><input type="checkbox" value="fever"> Fever</label>
+        <label><input type="checkbox" value="sudden_death"> Sudden death</label>
+        <label><input type="checkbox" value="loss_appetite"> Loss of appetite</label>
+        <label><input type="checkbox" value="skin_discoloration"> Skin discoloration (red/purple)</label>
+        <label><input type="checkbox" value="bleeding"> Bleeding / hemorrhage</label>
+        <label><input type="checkbox" value="diarrhea"> Diarrhea</label>
+        <label><input type="checkbox" value="vomiting"> Vomiting</label>
+        <label><input type="checkbox" value="coughing"> Coughing</label>
+        <label><input type="checkbox" value="respiratory_distress"> Difficulty breathing</label>
+        <label><input type="checkbox" value="nasal_discharge"> Nasal discharge</label>
+        <label><input type="checkbox" value="weak_piglets"> Weak or stillborn piglets</label>
+        <label><input type="checkbox" value="abortions"> Abortions</label>
+        <label><input type="checkbox" value="weight_loss"> Weight loss / wasting</label>
+        <label><input type="checkbox" value="enlarged_lymph"> Enlarged lymph nodes</label>
+        <label><input type="checkbox" value="jaundice"> Jaundice</label>
+        <label><input type="checkbox" value="dry_cough"> Dry persistent cough</label>
+        <label><input type="checkbox" value="lameness"> Lameness / arthritis</label>
+        <label><input type="checkbox" value="diamond_skin"> Diamond-shaped skin lesions</label>
+        <label><input type="checkbox" value="abdominal_pain"> Abdominal pain</label>
+        <label><input type="checkbox" value="sneezing"> Sneezing</label>
+    </div>
+</div>
+
+<button id="identify">Identify Disease</button>
+<button id="clear">Clear</button>
+
+<h2>Results</h2>
+<div id="output"></div>
+
+<footer>
+    Created by Sebastian (D21)
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
